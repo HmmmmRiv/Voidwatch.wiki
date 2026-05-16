@@ -11,6 +11,7 @@ Welcome to the Voidwatch project wiki.
   - [Endings](Endings) — narrative endings reference _(WIP)_
   - **Gameplay Loop**
     - [Curlier Loop](Curlier-Loop) _(WIP)_
+    - [Simon Loop](Simon-Loop) _(WIP)_
 
 ---
 
