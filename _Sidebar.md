@@ -10,4 +10,5 @@
   **Gameplay Loop**
   - [Curlier Loop](Curlier-Loop)
   - [Simon Loop](Simon-Loop)
+  - [Bourgeois Loop](Bourgeois-Loop)
 
