@@ -157,6 +157,95 @@ flowchart TD
 
 ---
 
+## Worked Example — The Cassiver Drift Survey
+
+A single contract followed from start to finish, to show how the three phases interlock into one continuous system. This is an **Exploration** contract that goes **partly wrong** — the kind of near-miss the loop is designed to produce.
+
+_Crew featured: **Cpt. Vance** (commander — leadership), **Lt. Chen** (technician — systems), **Sgt. Reed** (soldier — breaching)._
+
+### Phase 1 — The Hub
+
+**1. The contract arrives.**
+The Halden Reach Consortium posts a survey contract: *chart the Cassiver Drift, an uncharted sector, and log anything of value.* The reward is modest; the deadline is 30 days.
+> **Mechanics:** Contracts are offered by **factions**, each carrying a **reward** and a **time limit**. Accepting Halden Reach work nudges the player's standing **down** with the rival Free Captains — the **consequence web** is live before the player has left the dock.
+
+**2. Reading the brief.**
+The brief claims the Drift is "astrographically quiet — no known hazards, no traffic." It is a cheap contract because it looks safe.
+> **Mechanics:** Intel starts here, and **intel can be wrong**. The player cannot verify the "quiet" claim from the Hub. The low reward is the game signalling: *cheap contracts are cheap for a reason.*
+
+**3. Crewing and outfitting.**
+The player assigns Vance, Chen, and Reed, and fits the ship with an upgraded **sensor suite** from the market — exploration leans on sensors.
+> **Mechanics:** **Assign crew** and **buy ship enhancements**. The med-bay **facility** is noted — it will matter if anyone gets hurt. Every one of these actions **advances the clock**: outfitting alone burns 4 of the 30 days.
+
+**4. The launch decision.**
+The player could spend more days drilling the crew at the Barracks for a combat bonus, or launch now with 26 days of margin. They launch now.
+> **Mechanics:** The **time-vs-readiness tension**. Preparation is real power, but the deadline is real too. Idle days would also drain **income** through upkeep — sitting still is never free.
+
+### Phase 2 — The Sector
+
+**5. Entering the Drift.**
+The ship arrives. The sector map is almost entirely **fog of war** — only the entry point is known.
+> **Mechanics:** Phase 2 begins with **ship + crew** on a **fog-of-war map**. The objective — *chart the region* — is the Exploration archetype: progress is measured in map revealed, not enemies destroyed.
+
+**6. The intel was wrong.**
+Chen's sensor sweep reveals what the brief denied: a slow-drifting **debris field** threading the entire Drift. Not "quiet" — cluttered and dangerous.
+> **Mechanics:** **False intel** resolves into truth through play. Chen's technician skill plus the sensor enhancement surface it **early** — a worse-equipped crew would have learned it by colliding with it.
+
+**7. A choice under pressure.**
+Two routes onward: a long, safe arc around the debris (costs days), or a tight passage straight through (fast, risks the hull). The player threads the passage.
+> **Mechanics:** **Decision under limited information** and **single-ship risk** — there is no second hull to absorb a mistake. The passage triggers an **auto-resolved** hazard check; the ship takes light hull damage. The player chose the risk and paid a small, known price.
+
+**8. The discovery.**
+Deep in the Drift, sensors catch a **space mystery**: a derelict vessel, generations old, fused to an asteroid — and it matches no registry. This is the contract's "anything of value."
+> **Mechanics:** **Space mysteries** are the texture of Phase 2 and the **gateway into Phase 3**. The player could log the derelict from range and leave — the contract is already satisfied — or board it for the real prize. Curiosity, and the thin reward, push them aboard.
+
+### Phase 3 — The Boarding
+
+**9. Choosing the boarding team.**
+The player sends all three: Reed (breaching), Chen (systems), Vance (lead).
+> **Mechanics:** **Select up to 3 crew.** These named people now carry **stakes** — they can be hurt or lost. The view drops to **turn-based tactical**.
+
+**10. Into the derelict.**
+The lights are dead. The team advances room by room on the action economy — flashlights, line of sight, scarce information.
+> **Mechanics:** **Turn-based tactics** and **atmosphere-first** design. No enemy need be present; the tension is in what the dark withholds.
+
+**11. The complication.**
+Chen forces a sealed bay to reach the ship's core data. A pressure fault blows the hatch — Chen is **injured**, and the team is split for several turns.
+> **Mechanics:** The **near-miss**. Not a combat loss — an environmental consequence of a reasonable action. The injury is **persistent**: Chen will need med-bay time back at the Hub.
+
+**12. The cosmic-mystery clue.**
+Vance recovers a fragment of the core log. It decodes partially — enough to confirm the derelict pre-dates human registry, and to raise a question the contract never asked.
+> **Mechanics:** Phase 3 is where the **deeper threads** surface. The clue is a reward in its own right — campaign knowledge, not cash.
+
+**13. Extraction.**
+The player pulls the team out rather than pressing deeper for more salvage. Reed carries Chen.
+> **Mechanics:** **Knowing when to stop.** Pressing on risked turning an injury into a death — a **permanent crew loss**. The player banks a partial haul and leaves.
+
+### Resolution & Consequences
+
+**14. Back up the chain.**
+The team returns to the ship (Phase 2), clears the Drift, and flies home (Phase 1).
+
+**15. Settling the contract.**
+
+- The survey is delivered **on time** — full reward, plus a salvage bonus for the derelict.
+- **Reputation** rises with Halden Reach and has **fallen** with the Free Captains.
+- **Income:** the reward clears upkeep and hull repairs with a thin surplus — a typically tight margin.
+- Chen is **out of action**, occupying the med-bay for several days — days the next contract's clock will feel.
+- The decoded fragment is logged as a **campaign thread** the player may choose to chase later.
+
+> **The loop closes.** A "successful" contract still cost a hull dent, an injured crew member, and ground lost with a faction — while opening a mystery worth more than the fee. That ledger of gain against cost, contract after contract, *is* the Curlier Loop.
+
+### Mechanics covered by this example
+
+| Phase | Mechanics demonstrated |
+|-------|------------------------|
+| **Hub** | Faction contracts · consequence web · deadlines · crew assignment · ship enhancements · facilities (med-bay) · time-advances-on-action · income & upkeep |
+| **Sector** | Fog of war · Exploration archetype · false / limited intel · crew & ship abilities · decision under uncertainty · auto-resolved hazard · single-ship risk · space mystery |
+| **Boarding** | 3-crew selection · turn-based tactics · atmosphere · environmental complication · persistent injury · cosmic-mystery clue · knowing when to extract |
+
+---
+
 ## Open threads
 
 To be resolved in later passes:
